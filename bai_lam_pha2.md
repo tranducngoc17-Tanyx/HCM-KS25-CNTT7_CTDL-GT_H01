@@ -4,14 +4,14 @@
 - **Họ tên:** Trần Đức Ngọc
 - **Lớp:** CNTT7
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://chatgpt.com/share/6b20ac50-5c14-83ec-9b02-bb04b0a6a205
 
 ## 4.6. Bệnh nhân rời hàng chờ
 
 > Chấm trực tiếp trên file smilecare/hang_doi.py (phương thức roi_hang).
 
-- [ ] roi_hang
+- [x] roi_hang
 
 ## 4.7. Kiểm thử roi_hang với pytest
 
@@ -20,7 +20,8 @@
 ### Kết quả chạy python -m pytest -q test_roi_hang.py
 
 ```text
-(Dán kết quả vào đây – xoá dòng này)
+..                                                                                                                                                  [100%]
+2 passed in 0.02s
 
 ```
 
